@@ -1,0 +1,79 @@
+/* General */
+.hover-raise {
+    transition: transform .2s ease, box-shadow .2s ease;
+}
+
+.hover-raise:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 1rem 2rem rgba(0, 0, 0, .15);
+}
+
+/* Futuristic gradient hero */
+.hero-gradient {
+    background: linear-gradient(120deg, #0ea5ea 0%, #2563eb 50%, #7c3aed 100%);
+    color: #fff;
+}
+
+/* Glassmorphism navbar */
+.glass-nav {
+    backdrop-filter: saturate(140%) blur(8px);
+    -webkit-backdrop-filter: saturate(140%) blur(8px);
+    background-color: rgba(255, 255, 255, 0.6);
+}
+
+[data-bs-theme="dark"] .glass-nav {
+    background-color: rgba(16, 16, 20, 0.6);
+}
+
+/* Pill buttons for filters */
+.btn-pill {
+    --bs-btn-padding-y: .375rem;
+    --bs-btn-padding-x: .85rem;
+    --bs-btn-border-radius: 50rem;
+    --bs-btn-color: var(--bs-primary);
+    --bs-btn-border-color: var(--bs-primary);
+    --bs-btn-hover-color: #fff;
+    --bs-btn-hover-bg: var(--bs-primary);
+    --bs-btn-hover-border-color: var(--bs-primary);
+    --bs-btn-active-color: #fff;
+    --bs-btn-active-bg: var(--bs-primary);
+    --bs-btn-active-border-color: var(--bs-primary);
+    background-color: transparent;
+    border: 1px solid var(--bs-primary);
+}
+
+.btn-pill.active {
+    background-color: var(--bs-primary);
+    color: #fff;
+}
+
+/* Input group tweaks */
+.input-group-lg .form-control {
+    padding-top: .6rem;
+    padding-bottom: .6rem;
+}
+
+.input-group .input-group-text {
+    border-top-left-radius: 50rem;
+    border-bottom-left-radius: 50rem;
+}
+
+.input-group .form-control {
+    border-top-right-radius: 50rem;
+    border-bottom-right-radius: 50rem;
+}
+
+/* Glow heading */
+.text-glow {
+    text-shadow: 0 4px 24px rgba(255, 255, 255, .35);
+}
+
+[data-bs-theme="dark"] .text-glow {
+    text-shadow: 0 4px 24px rgba(124, 58, 237, .45);
+}
+
+/* Card images rounded */
+.card .card-img-top {
+    border-top-left-radius: .75rem;
+    border-top-right-radius: .75rem;
+}
